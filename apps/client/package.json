@@ -1,0 +1,22 @@
+{
+  "name": "@repo/client",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./hono1": "./src/hono1/index.ts",
+    "./hono2": "./src/hono2/index.ts"
+  },
+  "scripts": {
+    "check": "vp check --fix"
+  },
+  "dependencies": {
+    "hono": "catalog:"
+  },
+  "devDependencies": {
+    "@repo/hono1": "workspace:*",
+    "@repo/hono2": "workspace:*",
+    "@repo/tsconfig": "workspace:*",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

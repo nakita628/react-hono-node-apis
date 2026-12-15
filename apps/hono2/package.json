@@ -1,0 +1,33 @@
+{
+  "name": "@repo/hono2",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "pnpm run '/^dev:/'",
+    "dev:api": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "dev:takibi": "hono-takibi --watch",
+    "start": "tsx --env-file-if-exists=.env src/index.ts",
+    "check": "vp check --fix",
+    "takibi": "hono-takibi"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@hono/zod-openapi": "^1.6.3",
+    "hono": "catalog:",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
+    "@types/node": "catalog:",
+    "@typespec/http": "catalog:",
+    "@typespec/openapi": "catalog:",
+    "@typespec/openapi3": "catalog:",
+    "hono-takibi": "^0.35.25",
+    "tsx": "^4.23.16",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}
